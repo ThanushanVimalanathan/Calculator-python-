@@ -7,11 +7,11 @@ if operator == "+" or operator == "-" or operator == "/" or operator == "*":
     num2 = float(input("Enter the 2nd number : "))
 
     if operator == "+":
-      print(num1 + num2)
+      print(round(num1 + num2),3) #round() function used for rounfigure and 3 refers digits after '.'
     elif operator == "-":
-      print(num1 - num2)
+     print(num1 - num2)
     elif operator == "/":
-      print(num1 / num2)
+      print(round(num1 / num2,3))
     elif operator == "*":
       print(num1 * num2)
     else:
